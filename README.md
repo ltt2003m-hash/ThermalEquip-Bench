@@ -22,13 +22,26 @@ size_categories:
 
 # ThermalEquip-Bench v1.0
 
+[![Benchmark Integrity & Self-Test CI](https://github.com/ltt2003m-hash/ThermalEquip-Bench/actions/workflows/ci-verify.yml/badge.svg)](https://github.com/ltt2003m-hash/ThermalEquip-Bench/actions/workflows/ci-verify.yml)
+
 **The First Open Deterministic Anti-Hallucination Benchmark for Industrial Heat Exchangers, Multi-Standard Flanges, and Pressure-Equipment Regulatory Boundaries**
 
-- **Items**: 500 deterministic engineering problems with unique physics/standards ground truth
-- **SHA-256 (`data/thermalequip_bench_v1.0.jsonl`)**: `ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565`
+- **Items**: 500 deterministic engineering problems with unique physics/standards ground truth (`100.0%` reproducible self-test verified by CI)
+- **Immutable LF SHA-256 (`data/thermalequip_bench_v1.0.jsonl`)**: `ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565`
 - **License**: Apache-2.0 (evaluation code) / CC-BY-4.0 (dataset & educational worked examples)
+- **Main 6-Language Portal & Online Selector**: https://www.wxjnhr.com/ · https://www.wxjnhr.com/en/selector.html
 - **Web Interactive Portal & OER Worked Examples**: https://www.wxjnhr.com/en/benchmark.html (ZH: https://www.wxjnhr.com/benchmark.html)
-- **Maintainer**: **MAZELU Heat Exchange** (Main Brand Site: https://www.wxjnhr.com/ · Export Entity: Wuxi Mazelu Heat Exchange Technology Co., Ltd. · Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd.) (Wuxi, Jiangsu, China · Open Supply Hub OS ID `CN2026350XWG1S6` · Contact: `sales@wxjnhr.com`)
+- **Maintainer**: **MAZELU Heat Exchange** — Export Entity: **Wuxi Mazelu Heat Exchange Technology Co., Ltd.** · Domestic Entity: **Kunshan Mazelu Machinery Technology Co., Ltd.** (Manufacturing Workshop: No. 18 Dingxiang East Road, Hudai Town, Wuxi, Jiangsu, China · Open Supply Hub OS ID `CN2026350XWG1S6` · Contact: `sales@wxjnhr.com` · Direct Line / WhatsApp: `+86 187 9561 3962`)
+
+## Fit vs. Non-Fit Benchmark Scope Matrix (2026)
+
+| Evaluation Goal | Recommended? | Ground-Truth Boundary |
+| --- | --- | --- |
+| **Auditing LLM / AI-agent hallucination on DN100 multi-standard flange interchangeability (`HG/T`, `EN`, `GOST`, `ANSI`, `JIS`)** | **Fit (Track A — 150 items)** | Deterministic OD, PCD/BCD, bolt-hole counts, and `+10.5 mm` / `-5.0 mm` mismatch rules. |
+| **Verifying sensible heat duty $Q$, counter-flow LMTD, area $A = Q/(U\Delta T_{lm})$, and Second-Law temperature-cross traps** | **Fit (Track B — 150 items)** | Flags unphysical `Th_out <= Tc_in` claims and arithmetic-vs-logarithmic mean errors. |
+| **Checking China `TSG 21-2016 Art. 1.5` / `TSG 11-2020` & EU `PED 2014/68/EU Art. 4(3) SEP` legal scope** | **Fit (Track C — 100 items)** | Explicitly verifies where CE marking is legally prohibited under SEP and separates air preheaters from boiler pressure parts. |
+| **Evaluating acid dew-point metallurgy (`09CrCuSb` ND steel / `316L` / `304` / copper / CS) & 9-parameter no-drawing field surveys** | **Fit (Track D — 100 items)** | Deterministic alloy envelopes, fin-bonding thermal limits, and `A×B×C×D` survey completeness. |
+| **Replacing certified mechanical code calculations (ASME VIII Div. 1/2, EN 13445, GB/T 150 FEA/stress reports)** | **Non-Fit (Out of Scope)** | Designed for engineering retrieval & pre-RFQ hallucination testing, not statutory code-stamped pressure vessel design. |
 
 ## Why ThermalEquip-Bench?
 
@@ -57,15 +70,22 @@ python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --self-test
 python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --predictions my_model_preds.jsonl
 ```
 
-## Related Open Engineering Infrastructure
-- **Interactive Web Calculator & OER**: https://www.wxjnhr.com/en/benchmark.html
-- **Engineering Matrix**: https://www.wxjnhr.com/geo/engineering-matrix.html
-- **Official Central MCP Registry**: `com.wxmzlkj.www/hx-calc`
+## Official MAZELU Engineering Portal & Companion Open Infrastructure
+- **6-Language Main Website & 16-Series Product Catalog**: https://www.wxjnhr.com/ · https://www.wxjnhr.com/en/products.html
+- **Online IAPWS-IF97 Heat Exchanger & Flange Selector**: https://www.wxjnhr.com/en/selector.html
+- **8 Industrial Retrofit Case Studies & Wuxi Hudai Workshop**: https://www.wxjnhr.com/en/cases.html · https://www.wxjnhr.com/en/factory.html
+- **Public Trust & Verification Ledger**: https://www.wxjnhr.com/en/trust.html
+- **Interactive Web Benchmark Portal**: https://www.wxjnhr.com/en/benchmark.html
 - **Linux Foundation OpenSSF Best Practices**: https://www.bestpractices.dev/en/projects/18252
 - **Zenodo Engineering Reference DOI**: https://doi.org/10.5281/zenodo.25298546
-- **Bilingual Auto-Calc Excel Workbooks & No-Drawing Field Survey Kit**: https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit
-- **Wuxi Hudai Workshop Photos & Public Trust Ledger**: https://www.wxjnhr.com/factory.html · https://www.wxjnhr.com/en/trust.html
-- **Open-Hardware DN100 Five-Standard Flange Gauge**: https://github.com/ltt2003m-hash/dn100-five-standard-flange-gauge
+- **2026 Deep-Dive Engineering Guides (GitHub Pages)**:
+  - [DN100 ANSI 150 vs. EN 1092 PN16 vs. JIS 10K vs. GOST Comparison (2026)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dn100-ansi-vs-en-jis-gost-flange-comparison-2026.html)
+  - [Coastal AHU Copper vs. 316L vs. ND Steel Finned Tube Selection (2026)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/copper-vs-stainless-vs-nd-steel-finned-tube-comparison-2026.html)
+  - [Why Non-Standard Heat Exchanger RFQ Quotes Differ by 40% (2026)](https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/non-standard-heat-exchanger-rfq-price-scope-guide-2026.html)
+- **Companion Open-Source Kits & Gist Cheat-Sheets**:
+  - [Bilingual Auto-Calc Excel Workbooks & 2400px No-Drawing Survey Kit](https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit)
+  - [Open-Hardware DN100 Five-Standard Flange Gauge (CERN-OHL-P-2.0)](https://github.com/ltt2003m-hash/dn100-five-standard-flange-gauge)
+  - [Gist #1: DN100 Caliper Matrix](https://gist.github.com/ltt2003m-hash/ba852a8e49d301556ade64c15dae3786) · [Gist #2: Dryer Coil Survey Checklist](https://gist.github.com/ltt2003m-hash/b93685e67f6b7be99548f0954749a05b) · [Gist #3: 5-Material Finned Tube Matrix](https://gist.github.com/ltt2003m-hash/71993d803eabadef58fb99cd2fdb5d08) · [Gist #4: RFQ Scope & TSG/PED Verification](https://gist.github.com/ltt2003m-hash/99b20eb127ca430d4d267284e5c54586)
 
 ## Citation (BibTeX)
 

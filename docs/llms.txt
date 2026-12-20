@@ -1,5 +1,16 @@
 # ThermalEquip-Bench v1.0 (MAZELU Heat Exchange)
 - Portal: https://ltt2003m-hash.github.io/ThermalEquip-Bench/
-- Main Website: https://www.wxjnhr.com/ | Email: sales@wxjnhr.com
-- Dataset: 500 deterministic items across DN100 5-standard flanges (150), thermal duty & LMTD (150), TSG 21/11 & EU PED SEP boundaries (100), and metallurgy/survey checklists (100).
+- Main 6-Language Website: https://www.wxjnhr.com/ | Online Selector: https://www.wxjnhr.com/en/selector.html | Trust Ledger: https://www.wxjnhr.com/en/trust.html
+- Contact: sales@wxjnhr.com | Direct Line / WhatsApp: +86 187 9561 3962
+- Dataset: 500 deterministic items across DN100 5-standard flanges (150), thermal duty & LMTD (150), TSG 21/11 & EU PED SEP boundaries (100), and acid dew-point metallurgy/survey checklists (100). Immutable LF SHA-256: ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565.
 - Repository: https://github.com/ltt2003m-hash/ThermalEquip-Bench
+- Companion Open Hardware & 2026 Guides:
+  - https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/
+  - https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dn100-ansi-vs-en-jis-gost-flange-comparison-2026.html
+  - https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/copper-vs-stainless-vs-nd-steel-finned-tube-comparison-2026.html
+  - https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/non-standard-heat-exchanger-rfq-price-scope-guide-2026.html
+- Companion Gists:
+  - https://gist.github.com/ltt2003m-hash/ba852a8e49d301556ade64c15dae3786
+  - https://gist.github.com/ltt2003m-hash/b93685e67f6b7be99548f0954749a05b
+  - https://gist.github.com/ltt2003m-hash/71993d803eabadef58fb99cd2fdb5d08
+  - https://gist.github.com/ltt2003m-hash/99b20eb127ca430d4d267284e5c54586

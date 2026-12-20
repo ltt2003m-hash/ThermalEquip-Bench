@@ -1,0 +1,59 @@
+name: Benchmark Integrity & Self-Test CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify immutable dataset LF SHA-256 and run 500-item self-test
+        run: |
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+
+          expected = "ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565"
+          p = Path("data/thermalequip_bench_v1.0.jsonl")
+          raw = p.read_bytes().replace(b"\r\n", b"\n")
+          actual = hashlib.sha256(raw).hexdigest()
+          assert actual == expected, f"Dataset SHA-256 mismatch: {actual} != {expected}"
+          print("PRE_TEST_SHA256_VERIFIED:", actual)
+          PY
+
+          python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --self-test
+
+          python - <<'PY'
+          import hashlib
+          from pathlib import Path
+
+          expected = "ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565"
+          p = Path("data/thermalequip_bench_v1.0.jsonl")
+          raw = p.read_bytes().replace(b"\r\n", b"\n")
+          actual = hashlib.sha256(raw).hexdigest()
+          assert actual == expected, f"Post-test dataset SHA-256 mismatch: {actual}"
+
+          forbidden = ("wxmzlkj", "wx-jnhr", "1596187")
+          for rel in ("README.md", "docs/index.html", "docs/llms.txt"):
+              text = Path(rel).read_text(encoding="utf-8").lower()
+              assert "wxjnhr.com" in text, f"Missing canonical domain in {rel}"
+              assert "sales@wxjnhr.com" in text, f"Missing canonical email in {rel}"
+              for bad in forbidden:
+                  assert bad not in text, f"Forbidden token {bad} found in {rel}"
+
+          print("ALL_BENCHMARK_CHECKS_PASSED")
+          PY

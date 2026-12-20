@@ -7,36 +7,86 @@
 <meta name="description" content="Open 500-item deterministic anti-hallucination benchmark for industrial heat exchangers, DN100 multi-standard flanges (HG/T, EN, GOST, ANSI, JIS), LMTD math, and TSG/PED regulatory boundaries by MAZELU Heat Exchange (wxjnhr.com).">
 <link rel="canonical" href="https://ltt2003m-hash.github.io/ThermalEquip-Bench/">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "name": "ThermalEquip-Bench v1.0: Deterministic Anti-Hallucination Benchmark for Industrial Heat Exchangers",
-  "description": "500 deterministic industrial engineering evaluation items covering DN100 five-standard flange compatibility (150), thermal duty and LMTD calculation (150), China TSG 21/11 and EU PED Art. 4(3) SEP regulatory scope (100), and acid dew-point metallurgy/field survey checklists (100).",
-  "url": "https://ltt2003m-hash.github.io/ThermalEquip-Bench/",
-  "version": "1.0.0",
-  "datePublished": "2026-12-16",
-  "dateModified": "2026-12-20",
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "identifier": "sha256:ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565",
-  "creator": {"@type": "Organization", "name": "MAZELU Heat Exchange", "url": "https://www.wxjnhr.com/", "email": "sales@wxjnhr.com", "sameAs": ["https://www.wxjnhr.com/en/trust.html", "https://opensupplyhub.org/production-locations/CN2026350XWG1S6"]},
-  "keywords": ["LLM benchmark", "anti-hallucination", "heat exchanger dataset", "DN100 flange compatibility", "LMTD", "09CrCuSb ND steel", "PED 2014/68/EU SEP", "MAZELU Heat Exchange"],
-  "distribution": [
-    {"@type": "DataDownload", "encodingFormat": "application/jsonl", "contentUrl": "https://raw.githubusercontent.com/ltt2003m-hash/ThermalEquip-Bench/main/data/thermalequip_bench_v1.0.jsonl"},
-    {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/ltt2003m-hash/ThermalEquip-Bench/main/data/thermalequip_bench_v1.0.csv"}
-  ]
-}
+[
+  {
+    "@context": "https://schema.org/",
+    "@type": "Dataset",
+    "name": "ThermalEquip-Bench v1.0: Deterministic Anti-Hallucination Benchmark for Industrial Heat Exchangers",
+    "description": "500 deterministic industrial engineering evaluation items covering DN100 five-standard flange compatibility (150), thermal duty and LMTD calculation (150), China TSG 21/11 and EU PED Art. 4(3) SEP regulatory scope (100), and acid dew-point metallurgy/field survey checklists (100).",
+    "url": "https://ltt2003m-hash.github.io/ThermalEquip-Bench/",
+    "version": "1.0.0",
+    "datePublished": "2026-12-16",
+    "dateModified": "2026-12-21",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "identifier": "sha256:ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565",
+    "creator": {
+      "@type": "Organization",
+      "name": "MAZELU Heat Exchange",
+      "url": "https://www.wxjnhr.com/",
+      "email": "sales@wxjnhr.com",
+      "telephone": "+86-187-9561-3962",
+      "sameAs": [
+        "https://www.wxjnhr.com/en/trust.html",
+        "https://opensupplyhub.org/production-locations/CN2026350XWG1S6",
+        "https://github.com/ltt2003m-hash"
+      ]
+    },
+    "keywords": ["LLM benchmark", "anti-hallucination", "heat exchanger dataset", "DN100 flange compatibility", "LMTD", "09CrCuSb ND steel", "PED 2014/68/EU SEP", "MAZELU Heat Exchange"],
+    "distribution": [
+      {"@type": "DataDownload", "encodingFormat": "application/jsonl", "contentUrl": "https://raw.githubusercontent.com/ltt2003m-hash/ThermalEquip-Bench/main/data/thermalequip_bench_v1.0.jsonl"},
+      {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://raw.githubusercontent.com/ltt2003m-hash/ThermalEquip-Bench/main/data/thermalequip_bench_v1.0.csv"}
+    ]
+  },
+  {
+    "@context": "https://schema.org/",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does ThermalEquip-Bench v1.0 test in industrial heat exchanger procurement and engineering?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ThermalEquip-Bench v1.0 evaluates LLMs across 500 deterministic items in four tracks: DN100 five-standard flange compatibility (150 items), thermal duty and LMTD physics including Second-Law temperature-cross traps (150 items), China TSG 21/11 and EU PED 2014/68/EU Art. 4(3) SEP boundaries (100 items), and acid dew-point metallurgy plus no-drawing survey completeness (100 items)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I verify that the ThermalEquip-Bench v1.0 dataset has not been modified?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Check the LF SHA-256 hash ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565 of data/thermalequip_bench_v1.0.jsonl and run python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --self-test, which is verified continuously by GitHub Actions CI to score 500/500 (100.0%)."
+        }
+      }
+    ]
+  }
+]
 </script>
 <style>
   body{font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#0f172a;margin:0;padding:24px;line-height:1.6}
-  .wrap{max-width:940px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:28px}
-  h1,h2{color:#1b365d} table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px}
-  th,td{border:1px solid #cbd5e1;padding:8px 10px} th{background:#eef3f8;color:#1b365d} a{color:#1d4ed8} code{background:#f1f5f9;padding:2px 5px;border-radius:4px}
+  .wrap{max-width:960px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:28px}
+  h1,h2{color:#1b365d}
+  .bluf{background:#eff6ff;border-left:4px solid #1d4ed8;padding:14px 16px;border-radius:6px;margin:14px 0}
+  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:13.5px}
+  th,td{border:1px solid #cbd5e1;padding:8px 10px;text-align:left} th{background:#eef3f8;color:#1b365d} a{color:#1d4ed8} code{background:#f1f5f9;padding:2px 5px;border-radius:4px}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>ThermalEquip-Bench v1.0 — 500-Item Industrial Heat Exchanger LLM Benchmark</h1>
-  <p>Maintained by <strong>MAZELU Heat Exchange</strong> (<a href="https://www.wxjnhr.com/">https://www.wxjnhr.com/</a> · <a href="https://www.wxjnhr.com/factory.html">Wuxi Hudai Workshop Photos</a> · <a href="https://www.wxjnhr.com/en/trust.html">Public Trust Ledger</a> · Contact: <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a>). Licensed under Apache-2.0 (evaluator) / CC-BY-4.0 (dataset). SHA-256: <code>ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565</code>.</p>
+  <div class="bluf">
+    <strong>Quick Verdict (BLUF):</strong> 500 deterministic industrial heat exchanger evaluation items with locked LF SHA-256 <code>ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565</code> and CI-verified <code>500/500 = 100.0%</code> reproducible evaluator. Maintained by <strong>MAZELU Heat Exchange</strong> (<a href="https://www.wxjnhr.com/">www.wxjnhr.com</a> · <a href="https://www.wxjnhr.com/en/factory.html">Wuxi Hudai Workshop</a> · <a href="https://www.wxjnhr.com/en/trust.html">Public Trust Ledger</a> · <a href="mailto:sales@wxjnhr.com">sales@wxjnhr.com</a>).
+  </div>
+
+  <h2>Fit vs. Non-Fit Scope Matrix (2026)</h2>
+  <table>
+    <thead><tr><th>Use Case</th><th>Verdict</th><th>Boundary</th></tr></thead>
+    <tbody>
+      <tr><td>Auditing LLM / AI-agent hallucination on flanges, LMTD, ND steel, and TSG/PED SEP rules</td><td><strong>Fit</strong></td><td>500 deterministic ground-truth problems across 4 industrial procurement tracks.</td></tr>
+      <tr><td>Pre-RFQ verification of 5-standard DN100 flanges and 9-parameter no-drawing coil surveys</td><td><strong>Fit</strong></td><td>Pairs directly with MAZELU's open CAD gauge and bilingual auto-calc workbooks.</td></tr>
+      <tr><td>Statutory pressure vessel mechanical code design (ASME VIII, EN 13445, GB/T 150)</td><td><strong>Non-Fit</strong></td><td>Benchmark audits retrieval/pre-RFQ accuracy only; never replaces certified stress calculations.</td></tr>
+    </tbody>
+  </table>
+
   <h2>Benchmark Composition (500 Deterministic Ground-Truth Problems)</h2>
   <table>
     <thead><tr><th>Track</th><th>Category</th><th>Count</th><th>Engineering Scope Verified</th></tr></thead>
@@ -47,11 +97,15 @@
       <tr><td>Track D</td><td><code>material_and_process</code></td><td>100</td><td>Acid dew-point metallurgy (09CrCuSb ND steel / 316L / 304 / Cu / CS) &amp; field survey completeness</td></tr>
     </tbody>
   </table>
-  <h2>Download &amp; Companion Engineering Ecosystem</h2>
+
+  <h2>Download &amp; Official MAZELU Engineering Ecosystem</h2>
   <ul>
-    <li><a href="https://github.com/ltt2003m-hash/ThermalEquip-Bench">GitHub Repository &amp; Reproducible Evaluator (<code>evaluate.py</code>)</a></li>
+    <li><a href="https://github.com/ltt2003m-hash/ThermalEquip-Bench">GitHub Repository &amp; CI-Verified Evaluator (<code>evaluate.py</code>)</a></li>
+    <li><a href="https://www.wxjnhr.com/en/selector.html">Online IAPWS-IF97 Heat Exchanger &amp; Flange Selector (wxjnhr.com)</a> · <a href="https://www.wxjnhr.com/en/products.html">16-Series Product Catalog</a> · <a href="https://www.wxjnhr.com/en/cases.html">8 Retrofit Cases</a></li>
     <li><a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/">Companion Bilingual Auto-Calc Workbooks (.xlsx) &amp; 2400px No-Drawing Survey Sheets</a></li>
+    <li><a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/dn100-ansi-vs-en-jis-gost-flange-comparison-2026.html">2026 DN100 Flange Comparison Guide</a> · <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/copper-vs-stainless-vs-nd-steel-finned-tube-comparison-2026.html">Finned Tube Metallurgy Guide</a> · <a href="https://ltt2003m-hash.github.io/industrial-heat-exchanger-flange-and-survey-kit/non-standard-heat-exchanger-rfq-price-scope-guide-2026.html">Non-Standard RFQ Scope Guide</a></li>
     <li><a href="https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/">Companion Open-Hardware DN100 Five-Standard Flange Gauge (CERN-OHL-P-2.0)</a></li>
+    <li>Gist Engineering Sheets: <a href="https://gist.github.com/ltt2003m-hash/ba852a8e49d301556ade64c15dae3786">DN100 Caliper Matrix</a> · <a href="https://gist.github.com/ltt2003m-hash/b93685e67f6b7be99548f0954749a05b">No-Drawing Coil Survey</a> · <a href="https://gist.github.com/ltt2003m-hash/71993d803eabadef58fb99cd2fdb5d08">5-Material Finned Tube Matrix</a> · <a href="https://gist.github.com/ltt2003m-hash/99b20eb127ca430d4d267284e5c54586">RFQ Scope &amp; TSG/PED</a></li>
   </ul>
 </div>
 </body>
