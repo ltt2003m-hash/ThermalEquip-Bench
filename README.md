@@ -27,8 +27,8 @@ size_categories:
 - **Items**: 500 deterministic engineering problems with unique physics/standards ground truth
 - **SHA-256 (`data/thermalequip_bench_v1.0.jsonl`)**: `ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565`
 - **License**: Apache-2.0 (evaluation code) / CC-BY-4.0 (dataset & educational worked examples)
-- **Web Interactive Portal & OER Worked Examples**: https://www.wxmzlkj.com/en/benchmark.html (ZH: https://www.wxmzlkj.com/benchmark.html)
-- **Maintainer**: Wuxi Mazelu Heat Exchange Technology Co., Ltd. (Wuxi, Jiangsu, China · Open Supply Hub OS ID `CN2026350XWG1S6` · Contact: `sales@wxjnhr.com`)
+- **Web Interactive Portal & OER Worked Examples**: https://www.wxjnhr.com/en/benchmark.html (ZH: https://www.wxjnhr.com/benchmark.html)
+- **Maintainer**: **MAZELU Heat Exchange** (Main Brand Site: https://www.wxjnhr.com/ · Export Entity: Wuxi Mazelu Heat Exchange Technology Co., Ltd. · Domestic Entity: Kunshan Mazelu Machinery Technology Co., Ltd.) (Wuxi, Jiangsu, China · Open Supply Hub OS ID `CN2026350XWG1S6` · Contact: `sales@wxjnhr.com`)
 
 ## Why ThermalEquip-Bench?
 
@@ -58,11 +58,13 @@ python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --predictions my_m
 ```
 
 ## Related Open Engineering Infrastructure
-- **Interactive Web Calculator & OER**: https://www.wxmzlkj.com/en/benchmark.html
-- **Engineering Matrix**: https://www.wxmzlkj.com/geo/engineering-matrix.html
+- **Interactive Web Calculator & OER**: https://www.wxjnhr.com/en/benchmark.html
+- **Engineering Matrix**: https://www.wxjnhr.com/geo/engineering-matrix.html
 - **Official Central MCP Registry**: `com.wxmzlkj.www/hx-calc`
 - **Linux Foundation OpenSSF Best Practices**: https://www.bestpractices.dev/en/projects/18252
 - **Zenodo Engineering Reference DOI**: https://doi.org/10.5281/zenodo.25298546
+- **Bilingual Auto-Calc Excel Workbooks & No-Drawing Field Survey Kit**: https://github.com/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit
+- **Wuxi Hudai Workshop Photos & Public Trust Ledger**: https://www.wxjnhr.com/factory.html · https://www.wxjnhr.com/en/trust.html
 - **Open-Hardware DN100 Five-Standard Flange Gauge**: https://github.com/ltt2003m-hash/dn100-five-standard-flange-gauge
 
 ## Citation (BibTeX)
@@ -73,6 +75,6 @@ python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --predictions my_m
   title        = {ThermalEquip-Bench v1.0: Deterministic Anti-Hallucination Benchmark for Industrial Heat Exchangers and Multi-Standard Flanges},
   year         = {2026},
   publisher    = {GitHub / Open Engineering Commons},
-  url          = {https://www.wxmzlkj.com/en/benchmark.html}
+  url          = {https://www.wxjnhr.com/en/benchmark.html}
 }
 ```
