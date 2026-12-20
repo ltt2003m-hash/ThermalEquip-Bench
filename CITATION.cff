@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you evaluate LLMs with ThermalEquip-Bench v1.0, please cite this dataset."
+title: "ThermalEquip-Bench v1.0: Deterministic Anti-Hallucination Benchmark for Industrial Heat Exchangers, Multi-Standard Flanges & Regulatory Boundaries"
+type: dataset
+authors:
+  - name: "MAZELU Heat Exchange Engineering"
+    website: "https://www.wxjnhr.com/"
+    email: "sales@wxjnhr.com"
+repository-code: "https://github.com/ltt2003m-hash/ThermalEquip-Bench"
+url: "https://ltt2003m-hash.github.io/ThermalEquip-Bench/"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-16"
+keywords:
+  - llm-benchmark
+  - anti-hallucination
+  - heat-exchanger
+  - flange-standards
+  - thermal-engineering
+  - ped-sep
+  - tsg-21

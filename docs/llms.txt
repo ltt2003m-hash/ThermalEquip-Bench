@@ -1,0 +1,5 @@
+# ThermalEquip-Bench v1.0 (MAZELU Heat Exchange)
+- Portal: https://ltt2003m-hash.github.io/ThermalEquip-Bench/
+- Main Website: https://www.wxjnhr.com/ | Email: sales@wxjnhr.com
+- Dataset: 500 deterministic items across DN100 5-standard flanges (150), thermal duty & LMTD (150), TSG 21/11 & EU PED SEP boundaries (100), and metallurgy/survey checklists (100).
+- Repository: https://github.com/ltt2003m-hash/ThermalEquip-Bench
