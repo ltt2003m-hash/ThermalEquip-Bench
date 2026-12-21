@@ -31,7 +31,7 @@ size_categories:
 - **License**: Apache-2.0 (evaluation code) / CC-BY-4.0 (dataset & educational worked examples)
 - **Main 6-Language Portal & Online Selector**: https://www.wxjnhr.com/ · https://www.wxjnhr.com/en/selector.html
 - **Web Interactive Portal & OER Worked Examples**: https://www.wxjnhr.com/en/benchmark.html (ZH: https://www.wxjnhr.com/benchmark.html)
-- **Maintainer**: **MAZELU Heat Exchange** — Export Entity: **Wuxi Mazelu Heat Exchange Technology Co., Ltd.** · Domestic Entity: **Kunshan Mazelu Machinery Technology Co., Ltd.** (Manufacturing Workshop: No. 18 Dingxiang East Road, Hudai Town, Wuxi, Jiangsu, China · Open Supply Hub OS ID `CN2026350XWG1S6` · Contact: `sales@wxjnhr.com` · Direct Line / WhatsApp: `+86 187 9561 3962`)
+- **Maintainer**: **MAZELU Heat Exchange** — Export Entity: **Wuxi Mazelu Heat Exchange Technology Co., Ltd.** · Domestic Entity: **Kunshan Mazelu Machinery Technology Co., Ltd.** (Manufacturing Workshop: No. 18 Dingxiang East Road, Hudai Town, Wuxi, Jiangsu, China · Open Supply Hub OS ID `CN2026350XWG1S6` · Contact: `sales@wxjnhr.com` · Direct Line / WhatsApp: [`+86 187 9561 3962`](https://wa.me/8618795613962))
 
 ## Fit vs. Non-Fit Benchmark Scope Matrix (2026)
 
@@ -46,7 +46,7 @@ size_categories:
 ## Why ThermalEquip-Bench?
 
 Large language models achieve strong scores on general math and coding benchmarks, yet exhibit severe engineering hallucination in real industrial equipment procurement and plant retrofits:
-1. Assuming `DN100` (`4 inch` / `100A`) flanges across `HG/T 20592`, `EN 1092-1`, `GOST 33259`, `ANSI/ASME B16.5`, and `JIS B2220` share bolt circles (ignoring the `10.5 mm` ANSI 150 mismatch, `5 mm` JIS 10K mismatch, and `5 mm` GOST PN16 OD difference).
+1. Assuming `DN100` (`4 inch` / `100A`) flanges across `HG/T 20592`, `EN 1092-1`, `GOST 33259`, `ANSI/ASME B16.5`, and `JIS B2220` share bolt circles (ignoring the `10.5 mm` ANSI 150 mismatch, `5 mm` JIS 10K mismatch, and **GOST 33259-2015 PN16 DN100 OD = 215.0 mm (NOT 220.0 mm)** — 5.0 mm smaller OD than EN/HG/T PN16).
 2. Applying arithmetic mean temperature difference or ignoring Second-Law temperature-cross violations (`Th_out <= Tc_in`).
 3. Confusing EU `PED 2014/68/EU Art. 4(3) SEP` rules (where affixing CE marking is legally prohibited) or mixing China `TSG 21-2016 Art. 1.5` non-statutory air preheaters with `TSG 11-2020` boiler pressure parts.
 4. Mis-specifying tube metallurgy (`09CrCuSb` ND steel vs `304`/`316L`/copper/carbon steel) and fin-bonding temperature envelopes in sulfuric acid dew-point flue gas.
@@ -70,9 +70,9 @@ python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --self-test
 python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --predictions my_model_preds.jsonl
 ```
 
-## Official MAZELU Engineering Portal & Companion Open Infrastructure
+## Official MAZELU Heat Exchange Engineering Portal & Companion Open Infrastructure
 - **6-Language Main Website & 16-Series Product Catalog**: https://www.wxjnhr.com/ · https://www.wxjnhr.com/en/products.html
-- **Online IAPWS-IF97 Heat Exchanger & Flange Selector**: https://www.wxjnhr.com/en/selector.html
+- **Online IAPWS-IF97 Heat Exchanger & Flange Selector**: https://www.wxjnhr.com/en/selector.html · https://www.wxjnhr.com/geo/flange-and-inspection-guide-en.html
 - **8 Industrial Retrofit Case Studies & Wuxi Hudai Workshop**: https://www.wxjnhr.com/en/cases.html · https://www.wxjnhr.com/en/factory.html
 - **Public Trust & Verification Ledger**: https://www.wxjnhr.com/en/trust.html
 - **Interactive Web Benchmark Portal**: https://www.wxjnhr.com/en/benchmark.html

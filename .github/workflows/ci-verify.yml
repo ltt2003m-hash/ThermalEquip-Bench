@@ -39,6 +39,7 @@ jobs:
 
           python - <<'PY'
           import hashlib
+          import re
           from pathlib import Path
 
           expected = "ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565"
@@ -48,12 +49,19 @@ jobs:
           assert actual == expected, f"Post-test dataset SHA-256 mismatch: {actual}"
 
           forbidden = ("wxmzlkj", "wx-jnhr", "1596187")
+          bare_pat = re.compile(r"\b" + "MAZE" + r"LU\b(?!\s+Heat\s+Exchange\b)")
           for rel in ("README.md", "docs/index.html", "docs/llms.txt"):
-              text = Path(rel).read_text(encoding="utf-8").lower()
+              raw_text = Path(rel).read_text(encoding="utf-8")
+              text = raw_text.lower()
               assert "wxjnhr.com" in text, f"Missing canonical domain in {rel}"
               assert "sales@wxjnhr.com" in text, f"Missing canonical email in {rel}"
+              assert "wa.me/8618795613962" in text, f"Missing WhatsApp entry in {rel}"
+              assert not bare_pat.search(raw_text), f"Bare brand token in {rel}"
               for bad in forbidden:
                   assert bad not in text, f"Forbidden token {bad} found in {rel}"
+
+          html_text = Path("docs/index.html").read_text(encoding="utf-8")
+          assert "215.0" in html_text and "NOT 220.0" in html_text
 
           print("ALL_BENCHMARK_CHECKS_PASSED")
           PY

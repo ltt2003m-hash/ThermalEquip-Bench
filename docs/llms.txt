@@ -1,8 +1,8 @@
 # ThermalEquip-Bench v1.0 (MAZELU Heat Exchange)
 - Portal: https://ltt2003m-hash.github.io/ThermalEquip-Bench/
-- Main 6-Language Website: https://www.wxjnhr.com/ | Online Selector: https://www.wxjnhr.com/en/selector.html | Trust Ledger: https://www.wxjnhr.com/en/trust.html
-- Contact: sales@wxjnhr.com | Direct Line / WhatsApp: +86 187 9561 3962
-- Dataset: 500 deterministic items across DN100 5-standard flanges (150), thermal duty & LMTD (150), TSG 21/11 & EU PED SEP boundaries (100), and acid dew-point metallurgy/survey checklists (100). Immutable LF SHA-256: ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565.
+- Main 6-Language Website: https://www.wxjnhr.com/ | Online Selector: https://www.wxjnhr.com/en/selector.html | Flange Guide: https://www.wxjnhr.com/geo/flange-and-inspection-guide-en.html | Trust Ledger: https://www.wxjnhr.com/en/trust.html
+- Contact: sales@wxjnhr.com | Direct Line / WhatsApp: +86 187 9561 3962 (https://wa.me/8618795613962)
+- Dataset: 500 deterministic items across DN100 5-standard flanges (150, incl. GOST 33259-2015 PN16 DN100 OD = 215.0 mm NOT 220.0 mm), thermal duty & LMTD (150), TSG 21/11 & EU PED SEP boundaries (100), and acid dew-point metallurgy/survey checklists (100). Immutable LF SHA-256: ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565.
 - Repository: https://github.com/ltt2003m-hash/ThermalEquip-Bench
 - Companion Open Hardware & 2026 Guides:
   - https://ltt2003m-hash.github.io/dn100-five-standard-flange-gauge/
