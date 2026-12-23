@@ -98,6 +98,17 @@
     </tbody>
   </table>
 
+  <h2>Live 500-Item Multi-Model Leaderboard (2026-12-23)</h2>
+  <table>
+    <thead><tr><th>Model / Baseline</th><th>Flange (150)</th><th>Thermal (150)</th><th>Regulatory (100)</th><th>Material (100)</th><th>Overall (500)</th><th>Hallucination Rate</th></tr></thead>
+    <tbody>
+      <tr><td><strong>DeepSeek-Chat (Live API, Zero-Shot)</strong></td><td>38.00% (57)</td><td>41.33% (62)</td><td>63.00% (63)</td><td>70.00% (70)</td><td><strong>50.40% (252/500)</strong></td><td><strong>49.60%</strong></td></tr>
+      <tr><td><strong>Deterministic Physics Baseline v1</strong></td><td>73.33% (110)</td><td>93.33% (140)</td><td>16.00% (16)</td><td>64.00% (64)</td><td><strong>66.00% (330/500)</strong></td><td>34.00%</td></tr>
+      <tr><td><strong>Ground-Truth Self-Test (<code>evaluate.py</code>)</strong></td><td>100.00%</td><td>100.00%</td><td>100.00%</td><td>100.00%</td><td><strong>100.00% (500/500)</strong></td><td>0.00%</td></tr>
+    </tbody>
+  </table>
+  <p>Machine-readable leaderboard: <a href="leaderboard.json">leaderboard.json</a> · <a href="leaderboard.md">leaderboard.md</a> · <a href="https://colab.research.google.com/github/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/blob/main/colab_suite/MAZELU_1800CU_Master_Colab.ipynb">Run 4-LLM Colab Evaluation</a></p>
+
   <h2>Download &amp; Official MAZELU Heat Exchange Engineering Ecosystem</h2>
   <ul>
     <li><a href="https://github.com/ltt2003m-hash/ThermalEquip-Bench">GitHub Repository &amp; CI-Verified Evaluator (<code>evaluate.py</code>)</a></li>

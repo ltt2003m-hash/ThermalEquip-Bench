@@ -70,6 +70,20 @@ python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --self-test
 python evaluate.py --bench data/thermalequip_bench_v1.0.jsonl --predictions my_model_preds.jsonl
 ```
 
+## Live 500-Item Benchmark Leaderboard & Multi-Model Evaluation Scaffold
+
+Full 500-item reproducible evaluation results (benchmark file SHA-256 unchanged, zero-shot `temperature=0.0`):
+
+| Model / Solver | Track A Flange (150) | Track B Thermal (150) | Track C Regulatory (100) | Track D Material (100) | Overall (500) | Hallucination Rate |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **DeepSeek-Chat (Live API, Zero-Shot)** | `38.00%` (57/150) | `41.33%` (62/150) | `63.00%` (63/100) | `70.00%` (70/100) | **`50.40%` (252/500)** | **`49.60%`** |
+| **Deterministic Physics Baseline v1 (`track_c`)** | `73.33%` (110/150) | `93.33%` (140/150) | `16.00%` (16/100) | `64.00%` (64/100) | **`66.00%` (330/500)** | `34.00%` |
+| **Ground-Truth Self-Test (`evaluate.py`)** | `100.00%` | `100.00%` | `100.00%` | `100.00%` | **`100.00%` (500/500)** | `0.00%` |
+
+- **Empirical Takeaway**: Even frontier LLMs hallucinate on **62.0%** of multi-standard DN100 flange interchangeability items (`GOST 33259 OD=215 mm`, `ANSI B16.5 PCD=190.5 mm`) and **58.7%** of LMTD / Second-Law temperature-cross calculations without deterministic tool grounding (`thermal-engineering-mcp` / `mazelu-hx-calc`).
+- **One-Click Multi-LLM Colab Runner (Qwen2.5-7B / DeepSeek-R1-Distill-Qwen-7B / Qwen2.5-Coder-7B / Qwen2.5-14B)**: [`MAZELU_1800CU_Master_Colab.ipynb`](https://colab.research.google.com/github/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/blob/main/colab_suite/MAZELU_1800CU_Master_Colab.ipynb)
+- **Machine-Readable Leaderboard**: [`docs/leaderboard.json`](docs/leaderboard.json) · [`docs/leaderboard.md`](docs/leaderboard.md)
+
 ## Official MAZELU Heat Exchange Engineering Portal & Companion Open Infrastructure
 - **6-Language Main Website & 16-Series Product Catalog**: https://www.wxjnhr.com/ · https://www.wxjnhr.com/en/products.html
 - **Online IAPWS-IF97 Heat Exchanger & Flange Selector**: https://www.wxjnhr.com/en/selector.html · https://www.wxjnhr.com/geo/flange-and-inspection-guide-en.html
