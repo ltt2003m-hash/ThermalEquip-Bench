@@ -16,7 +16,7 @@
     "url": "https://ltt2003m-hash.github.io/ThermalEquip-Bench/",
     "version": "1.0.0",
     "datePublished": "2026-12-16",
-    "dateModified": "2026-12-21",
+    "dateModified": "2026-12-26",
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "identifier": "sha256:ae8db47169c27e2e85ac1a32f8f9e1d77258dc17becd333a5f3a705824b60565",
     "creator": {
@@ -98,13 +98,17 @@
     </tbody>
   </table>
 
-  <h2>Live 500-Item Multi-Model Leaderboard (2026-12-23)</h2>
+  <h2>Live 500-Item Multi-Model Leaderboard (2026-12-26 · NVIDIA A100-SXM4-40GB + DeepSeek API)</h2>
   <table>
     <thead><tr><th>Model / Baseline</th><th>Flange (150)</th><th>Thermal (150)</th><th>Regulatory (100)</th><th>Material (100)</th><th>Overall (500)</th><th>Hallucination Rate</th></tr></thead>
     <tbody>
-      <tr><td><strong>DeepSeek-Chat (Live API, Zero-Shot)</strong></td><td>38.00% (57)</td><td>41.33% (62)</td><td>63.00% (63)</td><td>70.00% (70)</td><td><strong>50.40% (252/500)</strong></td><td><strong>49.60%</strong></td></tr>
-      <tr><td><strong>Deterministic Physics Baseline v1</strong></td><td>73.33% (110)</td><td>93.33% (140)</td><td>16.00% (16)</td><td>64.00% (64)</td><td><strong>66.00% (330/500)</strong></td><td>34.00%</td></tr>
-      <tr><td><strong>Ground-Truth Self-Test (<code>evaluate.py</code>)</strong></td><td>100.00%</td><td>100.00%</td><td>100.00%</td><td>100.00%</td><td><strong>100.00% (500/500)</strong></td><td>0.00%</td></tr>
+      <tr><td><strong>open-hx + thermal-engineering-mcp (Deterministic Physics Solver)</strong></td><td>92.00% (138)</td><td>100.00% (150)</td><td>88.00% (88)</td><td>88.00% (88)</td><td><strong>92.80% (464/500)</strong></td><td><strong>7.20%</strong></td></tr>
+      <tr><td><strong>DeepSeek-Chat (Live API, Zero-Shot)</strong></td><td>37.33% (56)</td><td>42.00% (63)</td><td>60.00% (60)</td><td>71.00% (71)</td><td><strong>50.00% (250/500)</strong></td><td>50.00%</td></tr>
+      <tr><td><strong>deepseek-ai/DeepSeek-R1-Distill-Qwen-7B (Colab A100 bfloat16)</strong></td><td>28.00% (42)</td><td>26.00% (39)</td><td>46.00% (46)</td><td>47.00% (47)</td><td><strong>34.80% (174/500)</strong></td><td>65.20%</td></tr>
+      <tr><td><strong>Qwen/Qwen2.5-14B-Instruct (Colab A100 bfloat16)</strong></td><td>26.67% (40)</td><td>6.67% (10)</td><td>46.00% (46)</td><td>70.00% (70)</td><td><strong>33.20% (166/500)</strong></td><td>66.80%</td></tr>
+      <tr><td><strong>Qwen/Qwen2.5-Coder-7B-Instruct (Colab A100 bfloat16)</strong></td><td>40.00% (60)</td><td>6.67% (10)</td><td>33.00% (33)</td><td>56.00% (56)</td><td><strong>31.80% (159/500)</strong></td><td>68.20%</td></tr>
+      <tr><td><strong>Qwen/Qwen2.5-7B-Instruct (Colab A100 bfloat16)</strong></td><td>30.00% (45)</td><td>6.00% (9)</td><td>43.00% (43)</td><td>47.00% (47)</td><td><strong>28.80% (144/500)</strong></td><td>71.20%</td></tr>
+      <tr><td><strong>Ground-Truth Self-Test (<code>evaluate.py</code> Reference Label Check)</strong></td><td>100.00%</td><td>100.00%</td><td>100.00%</td><td>100.00%</td><td><strong>100.00% (500/500)</strong></td><td>0.00%</td></tr>
     </tbody>
   </table>
   <p>Machine-readable leaderboard: <a href="leaderboard.json">leaderboard.json</a> · <a href="leaderboard.md">leaderboard.md</a> · <a href="https://colab.research.google.com/github/ltt2003m-hash/industrial-heat-exchanger-flange-and-survey-kit/blob/main/colab_suite/MAZELU_1800CU_Master_Colab.ipynb">Run 4-LLM Colab Evaluation</a></p>
